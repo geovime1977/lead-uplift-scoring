@@ -40,3 +40,21 @@ PYTHONPATH=src .venv/bin/python -m leaduplift.executar
 ```
 
 Output: `resultados/metricas.json`. The data file is not redistributed.
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv pip install -r requirements.txt
+```
+
+### Executar
+```bash
+# veja o README ou os arquivos principais do projeto
+```
+
+### Benchmark
+<!-- TODO: adicionar métricas de desempenho -->
+
+### Caso Real
+<!-- TODO: adicionar caso real de aplicação -->
