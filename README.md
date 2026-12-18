@@ -41,20 +41,13 @@ PYTHONPATH=src .venv/bin/python -m leaduplift.executar
 
 Output: `resultados/metricas.json`. The data file is not redistributed.
 
-## Exemplos de Uso
+## Usage
 
-### Instalação
 ```bash
 uv venv && uv pip install -r requirements.txt
+curl -L -o data/hillstrom.csv http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv
+.venv/bin/python -m pytest -q
+PYTHONPATH=src .venv/bin/python -m leaduplift.executar
 ```
 
-### Executar
-```bash
-# veja o README ou os arquivos principais do projeto
-```
-
-### Benchmark
-<!-- TODO: adicionar métricas de desempenho -->
-
-### Caso Real
-<!-- TODO: adicionar caso real de aplicação -->
+The run writes `resultados/metricas.json` with the experiment checks, average effects, Qini per learner and the capacity-constrained policy comparison reported in Findings above.
